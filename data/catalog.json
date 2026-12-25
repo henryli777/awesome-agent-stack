@@ -97,8 +97,8 @@
       "website": "https://openai.github.io/openai-agents-python/",
       "license": "MIT",
       "api_license": "MIT",
-      "stars": 31515,
-      "pushed_at": "2026-12-24T07:24:26Z",
+      "stars": 31551,
+      "pushed_at": "2026-12-25T07:40:17Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -108,7 +108,7 @@
       "source_evidence_url": "https://github.com/openai/openai-agents-python/blob/125efa029b4bfd84238bd2c4fd69c3406f802663/src/agents/__init__.py",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/openai/openai-agents-python",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "langchain-ai/langgraph",
@@ -132,7 +132,7 @@
       "website": "https://docs.langchain.com/oss/python/langgraph/",
       "license": "MIT",
       "api_license": "MIT",
-      "stars": 46725,
+      "stars": 46775,
       "pushed_at": "2026-12-22T18:54:43Z",
       "archived": false,
       "fork": false,
@@ -143,7 +143,7 @@
       "source_evidence_url": "https://github.com/langchain-ai/langgraph/blob/bfcfea554ed5c7f7be562cebf8825e911b493ab1/libs/checkpoint-postgres/langgraph/checkpoint/postgres/base.py",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/langchain-ai/langgraph",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "microsoft/agent-framework",
@@ -167,8 +167,8 @@
       "website": "https://learn.microsoft.com/en-us/agent-framework/",
       "license": "MIT",
       "api_license": "MIT",
-      "stars": 478,
-      "pushed_at": "2026-12-24T05:41:02Z",
+      "stars": 492,
+      "pushed_at": "2026-12-24T14:41:26Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -178,7 +178,7 @@
       "source_evidence_url": "https://github.com/microsoft/agent-framework/blob/2d9cc3f8ae465baf1aed3022f89b6848db4ffa7b/dotnet/src/Aspire.Hosting.AgentFramework.DevUI/AgentEntityInfo.cs",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/microsoft/agent-framework",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "crewAIInc/crewAI",
@@ -202,8 +202,8 @@
       "website": "https://docs.crewai.com",
       "license": "MIT",
       "api_license": "MIT",
-      "stars": 62201,
-      "pushed_at": "2026-12-24T07:24:44Z",
+      "stars": 62235,
+      "pushed_at": "2026-12-25T01:01:43Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -213,7 +213,7 @@
       "source_evidence_url": "https://github.com/crewAIInc/crewAI/blob/ed71a6f4d631917d8384b4ad44f08bb09647eecd/lib/cli/src/crewai_cli/__init__.py",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/crewAIInc/crewAI",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "pydantic/pydantic-ai",
@@ -237,8 +237,8 @@
       "website": "https://pydantic.dev/docs/ai/",
       "license": "MIT",
       "api_license": "MIT",
-      "stars": 21901,
-      "pushed_at": "2026-12-24T07:22:55Z",
+      "stars": 21930,
+      "pushed_at": "2026-12-25T05:04:29Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -248,7 +248,7 @@
       "source_evidence_url": "https://github.com/pydantic/pydantic-ai/blob/36529f3a8ebc5a5675129fe6262223b9da0815ec/pydantic_ai_slim/pydantic_ai/_agent_graph.py",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/pydantic/pydantic-ai",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "google/adk-python",
@@ -272,7 +272,7 @@
       "website": "https://adk.dev/",
       "license": "Apache-2.0",
       "api_license": "Apache-2.0",
-      "stars": 22807,
+      "stars": 22816,
       "pushed_at": "2026-12-24T03:17:39Z",
       "archived": false,
       "fork": false,
@@ -283,7 +283,7 @@
       "source_evidence_url": "https://github.com/google/adk-python/blob/128faabb6dddacf26e029aa8c28c903c3a7a6b61/src/google/adk/__init__.py",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/google/adk-python",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "modelcontextprotocol/python-sdk",
@@ -307,7 +307,7 @@
       "website": "https://py.sdk.modelcontextprotocol.io/",
       "license": "MIT",
       "api_license": "MIT",
-      "stars": 25238,
+      "stars": 25248,
       "pushed_at": "2026-12-23T10:42:02Z",
       "archived": false,
       "fork": false,
@@ -318,7 +318,7 @@
       "source_evidence_url": "https://github.com/modelcontextprotocol/python-sdk/blob/91941ed4d3985d59def99e090baa3f880c626cc8/src/mcp-types/mcp_types/__init__.py",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/modelcontextprotocol/python-sdk",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "modelcontextprotocol/typescript-sdk",
@@ -342,8 +342,8 @@
       "website": "https://ts.sdk.modelcontextprotocol.io/v2/",
       "license": "Apache-2.0 / MIT",
       "api_license": "NOASSERTION",
-      "stars": 13980,
-      "pushed_at": "2026-12-24T01:22:33Z",
+      "stars": 13989,
+      "pushed_at": "2026-12-24T16:11:01Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -357,7 +357,7 @@
       },
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/modelcontextprotocol/typescript-sdk",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "modelcontextprotocol/inspector",
@@ -381,8 +381,8 @@
       "website": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector",
       "license": "Apache-2.0 / MIT",
       "api_license": "NOASSERTION",
-      "stars": 11556,
-      "pushed_at": "2026-12-24T07:27:17Z",
+      "stars": 11562,
+      "pushed_at": "2026-12-25T07:17:48Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -396,7 +396,7 @@
       },
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/modelcontextprotocol/inspector",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "modelcontextprotocol/registry",
@@ -420,8 +420,8 @@
       "website": "https://registry.modelcontextprotocol.io/docs",
       "license": "Apache-2.0 / MIT",
       "api_license": "NOASSERTION",
-      "stars": 7597,
-      "pushed_at": "2026-12-23T23:33:15Z",
+      "stars": 7600,
+      "pushed_at": "2026-12-24T21:58:11Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -435,7 +435,7 @@
       },
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/modelcontextprotocol/registry",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "PrefectHQ/fastmcp",
@@ -459,8 +459,8 @@
       "website": "https://gofastmcp.com",
       "license": "Apache-2.0",
       "api_license": "Apache-2.0",
-      "stars": 29106,
-      "pushed_at": "2026-12-24T07:16:49Z",
+      "stars": 29114,
+      "pushed_at": "2026-12-25T07:42:13Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -470,7 +470,7 @@
       "source_evidence_url": "https://github.com/PrefectHQ/fastmcp/blob/e2fcc412001ff7414095c5dc282f94c70299a612/fastmcp_slim/fastmcp/apps/app.py",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/PrefectHQ/fastmcp",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "morluto/rea",
@@ -529,8 +529,8 @@
       "website": "https://developers.openai.com/codex",
       "license": "Apache-2.0",
       "api_license": "Apache-2.0",
-      "stars": 139835,
-      "pushed_at": "2026-12-24T03:42:23Z",
+      "stars": 139972,
+      "pushed_at": "2026-12-25T04:44:10Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -540,7 +540,7 @@
       "source_evidence_url": "https://github.com/openai/codex/blob/2351d9e1b608e6f9d9a3699b71d7eb39ee41cfa4/codex-rs/agent-graph-store/src/error.rs",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/openai/codex",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "anomalyco/opencode",
@@ -564,8 +564,8 @@
       "website": "https://opencode.ai",
       "license": "MIT",
       "api_license": "MIT",
-      "stars": 235769,
-      "pushed_at": "2026-12-24T07:30:28Z",
+      "stars": 236123,
+      "pushed_at": "2026-12-25T05:51:38Z",
       "archived": false,
       "fork": false,
       "default_branch": "dev",
@@ -575,7 +575,7 @@
       "source_evidence_url": "https://github.com/anomalyco/opencode/blob/388406238bd5ca15564a762840a2362c3a45bd9c/packages/app/src/addons/serialize.ts",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/anomalyco/opencode",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "OpenHands/OpenHands",
@@ -599,8 +599,8 @@
       "website": "https://openhands.dev",
       "license": "MIT",
       "api_license": "MIT",
-      "stars": 96238,
-      "pushed_at": "2026-12-24T06:37:01Z",
+      "stars": 96320,
+      "pushed_at": "2026-12-25T00:07:51Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -610,7 +610,7 @@
       "source_evidence_url": "https://github.com/OpenHands/OpenHands/blob/553d4519113192a80fb18376fdb6c1e39fa06387/src/api/acp-service/acp-service.api.ts",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/OpenHands/OpenHands",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "google-gemini/gemini-cli",
@@ -634,7 +634,7 @@
       "website": "https://geminicli.com",
       "license": "Apache-2.0",
       "api_license": "Apache-2.0",
-      "stars": 110218,
+      "stars": 110245,
       "pushed_at": "2026-12-24T01:27:37Z",
       "archived": false,
       "fork": false,
@@ -645,7 +645,7 @@
       "source_evidence_url": "https://github.com/google-gemini/gemini-cli/blob/2ce1a6963e9e53a04afaf76111e4527cfa7c5dd7/packages/a2a-server/src/agent/executor.ts",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/google-gemini/gemini-cli",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "repo": "vercel-labs/skills",
@@ -669,7 +669,7 @@
       "website": "https://skills.sh",
       "license": "MIT",
       "api_license": "MIT",
-      "stars": 44884,
+      "stars": 44998,
       "pushed_at": "2026-12-23T06:25:26Z",
       "archived": false,
       "fork": false,
@@ -680,7 +680,7 @@
       "source_evidence_url": "https://github.com/vercel-labs/skills/blob/e878c4502674f84094dc27b5ad94ddaf64f22551/src/add.ts",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/vercel-labs/skills",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "langfuse",
@@ -701,8 +701,8 @@
         "self-hosted"
       ],
       "license": "MIT",
-      "stars": 39001,
-      "pushed_at": "2026-12-24T06:10:43Z",
+      "stars": 39037,
+      "pushed_at": "2026-12-25T03:29:04Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -727,7 +727,7 @@
       ],
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/langfuse/langfuse",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "langsmith-sdk",
@@ -776,7 +776,7 @@
       "license_scope_check_url": "https://api.github.com/repos/langchain-ai/langsmith-sdk/git/trees/19d9fe45dc0d156d7507d983cd23f80daa39693a?recursive=1",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/langchain-ai/langsmith-sdk",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "agentops",
@@ -797,7 +797,7 @@
         "cost-tracking"
       ],
       "license": "MIT",
-      "stars": 6039,
+      "stars": 6041,
       "pushed_at": "2026-06-25T08:25:03Z",
       "archived": false,
       "fork": false,
@@ -828,7 +828,7 @@
       ],
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/AgentOps-AI/agentops",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "helicone",
@@ -849,7 +849,7 @@
         "self-hosted"
       ],
       "license": "Apache-2.0",
-      "stars": 6328,
+      "stars": 6331,
       "pushed_at": "2026-12-20T22:20:27Z",
       "archived": false,
       "fork": false,
@@ -876,7 +876,7 @@
       "license_scope_check_url": "https://api.github.com/repos/Helicone/helicone/git/trees/067d9290acb4f1fc9320e902fc67b4b399b50363?recursive=1",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/Helicone/helicone",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "promptfoo",
@@ -897,8 +897,8 @@
         "ci"
       ],
       "license": "MIT",
-      "stars": 28788,
-      "pushed_at": "2026-12-24T06:20:35Z",
+      "stars": 28837,
+      "pushed_at": "2026-12-25T07:40:24Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -923,7 +923,7 @@
       "scope_evidence_url": "https://github.com/promptfoo/promptfoo/blob/e4347d3d0d50b706d9a079d0d96bd1cc5f1c0695/site/docs/enterprise/index.md",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/promptfoo/promptfoo",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "deepeval",
@@ -944,7 +944,7 @@
         "python"
       ],
       "license": "Apache-2.0",
-      "stars": 20448,
+      "stars": 20472,
       "pushed_at": "2026-12-21T08:12:12Z",
       "archived": false,
       "fork": false,
@@ -970,7 +970,7 @@
       "license_scope_check_url": "https://api.github.com/repos/confident-ai/deepeval/git/trees/0fb05d028b5ded9e4c466140ab3f3af90b801944?recursive=1",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/confident-ai/deepeval",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "ragas",
@@ -991,7 +991,7 @@
         "test-generation"
       ],
       "license": "Apache-2.0",
-      "stars": 16679,
+      "stars": 16685,
       "pushed_at": "2026-11-14T03:06:20Z",
       "archived": false,
       "fork": false,
@@ -1016,7 +1016,7 @@
       ],
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/vibrantlabsai/ragas",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "inspect-ai",
@@ -1037,8 +1037,8 @@
         "tool-use"
       ],
       "license": "MIT",
-      "stars": 3630,
-      "pushed_at": "2026-12-24T04:59:09Z",
+      "stars": 3642,
+      "pushed_at": "2026-12-25T02:22:17Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -1059,7 +1059,7 @@
       "license_scope_check_url": "https://api.github.com/repos/UKGovernmentBEIS/inspect_ai/git/trees/ba238b00c6da2b61da97577bf839370b1674e847?recursive=1",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/UKGovernmentBEIS/inspect_ai",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "garak",
@@ -1080,7 +1080,7 @@
         "python"
       ],
       "license": "Apache-2.0",
-      "stars": 12934,
+      "stars": 13073,
       "pushed_at": "2026-12-22T20:49:28Z",
       "archived": false,
       "fork": false,
@@ -1105,7 +1105,7 @@
       ],
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/NVIDIA/garak",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "invariant",
@@ -1148,7 +1148,7 @@
       "license_scope_check_url": "https://api.github.com/repos/invariantlabs-ai/invariant/git/trees/2340fe2d9cd619f73d5b67fa05bf8a08c7cad515?recursive=1",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/invariantlabs-ai/invariant",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "guardrails-ai",
@@ -1169,7 +1169,7 @@
         "python"
       ],
       "license": "Apache-2.0",
-      "stars": 7712,
+      "stars": 7717,
       "pushed_at": "2026-12-22T17:23:13Z",
       "archived": false,
       "fork": false,
@@ -1191,7 +1191,7 @@
       "license_scope_check_url": "https://api.github.com/repos/guardrails-ai/guardrails/git/trees/06d0ff2c5f9bcb493d976b76f885e37e41ce845d?recursive=1",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/guardrails-ai/guardrails",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "giskard",
@@ -1212,8 +1212,8 @@
         "red-teaming"
       ],
       "license": "Apache-2.0",
-      "stars": 6025,
-      "pushed_at": "2026-12-24T07:30:07Z",
+      "stars": 6027,
+      "pushed_at": "2026-12-25T05:49:45Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -1234,7 +1234,7 @@
       "license_scope_check_url": "https://api.github.com/repos/Giskard-AI/giskard-oss/git/trees/48814003452c07c19339278e77a13fa07956d1b7?recursive=1",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/Giskard-AI/giskard-oss",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "nemo-guardrails",
@@ -1255,7 +1255,7 @@
         "python"
       ],
       "license": "Apache-2.0",
-      "stars": 7759,
+      "stars": 7767,
       "pushed_at": "2026-12-22T11:24:54Z",
       "archived": false,
       "fork": false,
@@ -1277,7 +1277,7 @@
       "license_scope_check_url": "https://api.github.com/repos/NVIDIA-NeMo/Guardrails/git/trees/7de04a5252ac470e2d562bd281814952672a9bde?recursive=1",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/NVIDIA-NeMo/Guardrails",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "openinference",
@@ -1298,8 +1298,8 @@
         "tracing"
       ],
       "license": "Apache-2.0",
-      "stars": 1379,
-      "pushed_at": "2026-12-23T19:38:00Z",
+      "stars": 1380,
+      "pushed_at": "2026-12-25T02:39:24Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -1327,7 +1327,7 @@
       ],
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/Arize-ai/openinference",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "inspect-evals",
@@ -1348,8 +1348,8 @@
         "python"
       ],
       "license": "MIT",
-      "stars": 793,
-      "pushed_at": "2026-12-21T03:39:16Z",
+      "stars": 795,
+      "pushed_at": "2026-12-24T19:45:51Z",
       "archived": false,
       "fork": false,
       "default_branch": "main",
@@ -1387,7 +1387,7 @@
       "scope_evidence_url": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/eb5383efecd8ac6d23fd276757b811f3db05a1f5/NOTICE",
       "curator_project": false,
       "metadata_source": "https://api.github.com/repos/UKGovernmentBEIS/inspect_evals",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "mcp-session-profiler",
@@ -1421,7 +1421,7 @@
       "curator_project": true,
       "source_evidence_url": "https://github.com/henryli777/mcp-session-profiler/blob/426cfd965161e4dd955f8e7c69de3a85302732eb/src/mcp_session_profiler/cli.py",
       "metadata_source": "https://api.github.com/repos/henryli777/mcp-session-profiler",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     },
     {
       "id": "rea-pentest-playbook-skill",
@@ -1445,7 +1445,7 @@
       "license": "MIT",
       "api_license": "MIT",
       "stars": 1,
-      "pushed_at": "2026-12-23T08:54:06Z",
+      "pushed_at": "2026-12-24T08:59:41Z",
       "checked_at": "2026-10-09",
       "evidence_url": "https://github.com/henryli777/rea--pentest-playbook-skill/blob/228ae444714bae7f3dce1ee8cbee0ce0cf334664/README.md",
       "license_evidence_url": "https://github.com/henryli777/rea--pentest-playbook-skill/blob/228ae444714bae7f3dce1ee8cbee0ce0cf334664/LICENSE",
@@ -1455,13 +1455,15 @@
       "curator_project": true,
       "source_evidence_url": "https://github.com/henryli777/rea--pentest-playbook-skill/blob/228ae444714bae7f3dce1ee8cbee0ce0cf334664/skills/rea-pentest-playbook/scripts/playbook.py",
       "metadata_source": "https://api.github.com/repos/henryli777/rea--pentest-playbook-skill",
-      "metadata_refreshed_at": "2026-12-24T07:30:38Z"
+      "metadata_refreshed_at": "2026-12-25T07:44:48Z"
     }
   ],
   "metadata_refresh": {
-    "status": "complete",
-    "attempted_at": "2026-12-24T07:30:38Z",
-    "failed_repos": [],
+    "status": "partial",
+    "attempted_at": "2026-12-25T07:44:48Z",
+    "failed_repos": [
+      "morluto/rea"
+    ],
     "last_complete_at": "2026-12-24T07:30:38Z"
   }
 }
