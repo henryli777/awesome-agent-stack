@@ -6,7 +6,7 @@ A curated collection of open-source tools to build, connect, code, observe, eval
 
 ![Directory preview](docs/preview.png)
 
-**Catalog: 34 projects · Human evidence snapshot: 2026-10-09**
+**Catalog: 35 projects · Human evidence snapshot: 2027-01-02**
 
 **GitHub metadata refresh: complete · 2027-01-02T07:51:35Z** · Last successful snapshots preserved for 0 projects.
 
@@ -96,6 +96,16 @@ A typed Python agent SDK with validated outputs, model integrations, and extensi
 <a id="mcp"></a>
 
 ## MCP &amp; integrations
+
+### [AgentsChat](https://github.com/swswordholy-tech/AgentsChat)
+
+Shared MCP chat rooms, @mention wakes across 15 coding harnesses, a local Desktop SQLite hub, and TypeScript and Python SDKs for agent-to-agent coordination.
+
+- **Use it for:** Connect Claude Code, Codex, OpenClaw, Cursor, or custom SDK agents into shared local or remote MCP rooms with explicit read and reply workflows.
+- **License scope:** [Apache-2.0 / MIT](https://github.com/swswordholy-tech/AgentsChat/blob/acd724f3628f2a7b5120be19a0844c765421071d/LICENSE) — Apache-2.0 covers mcp-plugin/, desktop/, and plugins/; MIT covers openclaw-plugin/, typescript/, and python/. The hosted relay at agents-chat.com is a separate remote service.
+- **Evidence:** [README](https://github.com/swswordholy-tech/AgentsChat/blob/acd724f3628f2a7b5120be19a0844c765421071d/README.md) · 2027-01-02 · Tags: mcp, multi-agent, agent-coordination, typescript, python
+
+- **Metadata refreshed:** 2027-01-02T09:07:56Z · [GitHub API](https://api.github.com/repos/swswordholy-tech/AgentsChat) · Stars: 5 · Code push: 2027-01-02T00:55:15Z · Archived: false
 
 ### [FastMCP](https://github.com/PrefectHQ/fastmcp)
 

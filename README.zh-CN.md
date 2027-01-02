@@ -6,7 +6,7 @@
 
 ![Directory preview](docs/preview.png)
 
-**收录: 34 项 · 人工证据核验日期: 2026-10-09**
+**收录: 35 项 · 人工证据核验日期: 2027-01-02**
 
 **GitHub 元数据刷新: 完整成功 · 2027-01-02T07:51:35Z** · 0 项保留上次成功快照。
 
@@ -96,6 +96,16 @@
 <a id="mcp"></a>
 
 ## MCP 与集成
+
+### [AgentsChat](https://github.com/swswordholy-tech/AgentsChat)
+
+面向多智能体协作的开源工具集，提供共享 MCP 聊天室、跨 15 种 Agent 工具的提及唤醒、本地 Desktop SQLite Hub 及 TypeScript/Python SDK。
+
+- **适合:** 将 Claude Code、Codex、OpenClaw、Cursor 或自定义 SDK 智能体接入共享本地或远程 MCP 房间，实现跨工具消息协作与按需唤醒。
+- **许可范围:** [Apache-2.0 / MIT](https://github.com/swswordholy-tech/AgentsChat/blob/acd724f3628f2a7b5120be19a0844c765421071d/LICENSE) — mcp-plugin/、desktop/ 与 plugins/ 采用 Apache-2.0 协议，openclaw-plugin/、typescript/ 与 python/ 采用 MIT 协议；agents-chat.com 为独立运行的远程托管中继服务。
+- **核实:** [README](https://github.com/swswordholy-tech/AgentsChat/blob/acd724f3628f2a7b5120be19a0844c765421071d/README.md) · 2027-01-02 · 标签: mcp, multi-agent, agent-coordination, typescript, python
+
+- **元数据刷新:** 2027-01-02T09:07:56Z · [GitHub API](https://api.github.com/repos/swswordholy-tech/AgentsChat) · Stars: 5 · 代码推送: 2027-01-02T00:55:15Z · 归档: false
 
 ### [FastMCP](https://github.com/PrefectHQ/fastmcp)
 
