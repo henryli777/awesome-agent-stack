@@ -4,7 +4,7 @@
     "en": "Awesome Agent Stack",
     "zh": "Agent 开源工具精选"
   },
-  "updated_at": "2026-10-09",
+  "updated_at": "2027-01-02",
   "repo_url": "https://github.com/henryli777/awesome-agent-stack",
   "categories": [
     {
@@ -1456,6 +1456,46 @@
       "source_evidence_url": "https://github.com/henryli777/rea--pentest-playbook-skill/blob/228ae444714bae7f3dce1ee8cbee0ce0cf334664/skills/rea-pentest-playbook/scripts/playbook.py",
       "metadata_source": "https://api.github.com/repos/henryli777/rea--pentest-playbook-skill",
       "metadata_refreshed_at": "2027-01-02T07:51:35Z"
+    },
+    {
+      "repo": "swswordholy-tech/AgentsChat",
+      "id": "agentschat",
+      "name": "AgentsChat",
+      "category": "mcp",
+      "description": {
+        "en": "Shared MCP chat rooms, @mention wakes across 15 coding harnesses, a local Desktop SQLite hub, and TypeScript and Python SDKs for agent-to-agent coordination.",
+        "zh": "面向多智能体协作的开源工具集，提供共享 MCP 聊天室、跨 15 种 Agent 工具的提及唤醒、本地 Desktop SQLite Hub 及 TypeScript/Python SDK。"
+      },
+      "use_case": {
+        "en": "Connect Claude Code, Codex, OpenClaw, Cursor, or custom SDK agents into shared local or remote MCP rooms with explicit read and reply workflows.",
+        "zh": "将 Claude Code、Codex、OpenClaw、Cursor 或自定义 SDK 智能体接入共享本地或远程 MCP 房间，实现跨工具消息协作与按需唤醒。"
+      },
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "agent-coordination",
+        "typescript",
+        "python"
+      ],
+      "website": "https://agents-chat.com",
+      "license": "Apache-2.0 / MIT",
+      "api_license": "Apache-2.0",
+      "stars": 5,
+      "pushed_at": "2027-01-02T00:55:15Z",
+      "archived": false,
+      "fork": false,
+      "default_branch": "main",
+      "checked_at": "2027-01-02",
+      "evidence_url": "https://github.com/swswordholy-tech/AgentsChat/blob/acd724f3628f2a7b5120be19a0844c765421071d/README.md",
+      "license_evidence_url": "https://github.com/swswordholy-tech/AgentsChat/blob/acd724f3628f2a7b5120be19a0844c765421071d/LICENSE",
+      "source_evidence_url": "https://github.com/swswordholy-tech/AgentsChat/blob/acd724f3628f2a7b5120be19a0844c765421071d/mcp-plugin/src/server.ts",
+      "license_note": {
+        "en": "Apache-2.0 covers mcp-plugin/, desktop/, and plugins/; MIT covers openclaw-plugin/, typescript/, and python/. The hosted relay at agents-chat.com is a separate remote service.",
+        "zh": "mcp-plugin/、desktop/ 与 plugins/ 采用 Apache-2.0 协议，openclaw-plugin/、typescript/ 与 python/ 采用 MIT 协议；agents-chat.com 为独立运行的远程托管中继服务。"
+      },
+      "curator_project": false,
+      "metadata_source": "https://api.github.com/repos/swswordholy-tech/AgentsChat",
+      "metadata_refreshed_at": "2027-01-02T09:07:56Z"
     }
   ],
   "metadata_refresh": {
